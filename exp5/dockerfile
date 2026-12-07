@@ -1,0 +1,5 @@
+FROM eclipse.temurin:17
+WORKDIR /apps
+COPY
+RUN javac sample_name.java
+CMD["java","sample_name"]
